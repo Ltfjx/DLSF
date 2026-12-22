@@ -20,6 +20,22 @@ npm install
 npm run start
 ```
 
+## Update
+先按 `Ctrl+C` 停止正在运行的 DLSF，然后在项目目录执行：
+
+```
+git pull
+npm install
+```
+
+完成后重新启动：
+
+```
+npm run start
+```
+
+`config.yml` 已被 `.gitignore` 忽略，更新不会覆盖你的本地配置。
+
 ## Tips
 新增了换课的功能，用于在你想选的某个课程的某个老师没有名额时，可以先选另一个老师，同时对你想选的老师进行检测，当出现空闲名额时，会自动退掉已经选择的班级，并选择你想选的班级。
 
